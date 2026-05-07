@@ -16,7 +16,7 @@ export const V2Portfolio: React.FC = () => {
         </div>
         
         <div className="v2-carousel fade-up delay-200">
-          {projects.map((project, index) => (
+          {projects.map((project) => (
             <div key={project.id} className="v2-carousel-item">
               <img src={project.image} alt={project.title} className="v2-rounded-image" />
               <div className="v2-carousel-info">

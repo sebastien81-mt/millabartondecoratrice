@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, MessageCircle, Camera, ArrowRight, MapPin } from 'lucide-react';
+import { Phone, MessageCircle, Camera, MapPin } from 'lucide-react';
 import { QuoteForm } from '../QuoteForm';
 import './V2ProcessAndContact.css';
 

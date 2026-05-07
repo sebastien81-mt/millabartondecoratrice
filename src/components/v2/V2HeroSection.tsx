@@ -9,28 +9,24 @@ export const V2HeroSection: React.FC = () => {
         <div className="v2-hero-layout fade-up">
           <div className="v2-hero-text-block">
             <h1 className="v2-text-massive">
-              Architecture<br/>
+              Architecte<br/>
               <span className="v2-hero-overlap">
-                <img src="/assets/v2_hero_chair.png" alt="Interior chair" className="v2-hero-floating-img" />
                 d'intérieur
               </span>
             </h1>
+            
+            <div className="v2-hero-sub-content">
+              <p className="v2-hero-subtitle">
+                Transformez votre appartement, maison, bureau ou restaurant parisien en un espace d'exception qui vous ressemble véritablement.
+              </p>
+              <a href="#contact" className="v2-pill-btn">
+                Recevez un devis gratuit <ArrowRight size={18} />
+              </a>
+            </div>
           </div>
           
           <div className="v2-hero-sidebar">
-            <p>
-              Découvrez des créations de mobilier et des aménagements premium conçus pour élever votre intérieur avec style, confort et durabilité.
-            </p>
-            <a href="#projets" className="v2-pill-btn">
-              Voir la Collection <ArrowRight size={18} />
-            </a>
-            
-            <div className="v2-hero-stats mt-8">
-              <div className="v2-stat-item">
-                <strong>+10 ans</strong>
-                <span>d'expérience parisienne</span>
-              </div>
-            </div>
+            <img src="/assets/v2_hero_kitchen.jpg" alt="Modern Kitchen Interior" className="v2-hero-main-img" />
           </div>
         </div>
       </div>

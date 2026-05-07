@@ -1,0 +1,80 @@
+.v2-hero {
+  padding-top: 10rem;
+  padding-bottom: 8rem;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+}
+
+.v2-hero-layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 4rem;
+  align-items: end;
+}
+
+.v2-hero-text-block {
+  position: relative;
+}
+
+.v2-hero-overlap {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.v2-hero-floating-img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 2rem;
+  margin-right: -2rem;
+  z-index: 2;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  transform: translateY(-20px);
+}
+
+.v2-hero-sidebar p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.mt-8 {
+  margin-top: 4rem;
+}
+
+.v2-stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.v2-stat-item strong {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.v2-stat-item span {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 1024px) {
+  .v2-hero-layout {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  
+  .v2-hero-floating-img {
+    width: 180px;
+    height: 180px;
+    margin-right: -1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .v2-hero-floating-img {
+    display: none; /* Hide floating image on very small screens to preserve text readability */
+  }
+}

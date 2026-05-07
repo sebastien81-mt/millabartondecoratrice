@@ -1,0 +1,81 @@
+.v2-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 2rem 0;
+}
+
+.v2-header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.v2-logo {
+  z-index: 1001;
+}
+
+.v2-logo a {
+  font-family: var(--font-body);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--v2-text-dark);
+  text-decoration: none;
+}
+
+.v2-desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.v2-desktop-nav a:not(.v2-pill-btn) {
+  font-size: 0.875rem;
+  color: var(--v2-text-dark);
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity var(--transition-fast);
+}
+
+.v2-desktop-nav a:not(.v2-pill-btn):hover {
+  opacity: 0.7;
+}
+
+.v2-mobile-toggle {
+  display: none;
+  color: var(--v2-text-dark);
+  z-index: 1001;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .v2-desktop-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: var(--v2-bg-light);
+    flex-direction: column;
+    justify-content: center;
+    gap: 3rem;
+    transform: translateY(-100%);
+    transition: transform var(--transition-normal);
+    opacity: 0;
+    pointer-events: none;
+  }
+  
+  .v2-desktop-nav.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: all;
+  }
+  
+  .v2-mobile-toggle {
+    display: block;
+  }
+}

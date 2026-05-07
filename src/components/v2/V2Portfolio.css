@@ -1,0 +1,80 @@
+.v2-portfolio {
+  padding-bottom: 8rem;
+}
+
+.v2-portfolio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.v2-portfolio-header h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+.v2-carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem 0;
+}
+
+.v2-carousel-item {
+  flex: 1;
+  transition: all var(--transition-normal);
+  text-align: center;
+}
+
+.v2-carousel-item img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  margin-bottom: 1.5rem;
+  transition: transform var(--transition-slow);
+}
+
+.v2-carousel-item.featured {
+  flex: 1.5;
+  transform: scale(1.1);
+  z-index: 2;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+  border-radius: 1.5rem;
+  background-color: var(--v2-bg-light); /* Adds a subtle frame contrast if image is dark */
+  padding: 1rem;
+}
+
+.v2-carousel-item.featured img {
+  border-radius: 1rem;
+}
+
+.v2-carousel-item.featured .v2-carousel-info h3 {
+  color: var(--v2-text-dark);
+}
+
+.v2-carousel-item.featured .v2-carousel-info span {
+  color: var(--text-muted);
+}
+
+.v2-carousel-info h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.v2-carousel-info span {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .v2-carousel {
+    flex-direction: column;
+    gap: 4rem;
+  }
+  
+  .v2-carousel-item.featured {
+    transform: none;
+    width: 100%;
+  }
+}

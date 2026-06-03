@@ -1,19 +1,19 @@
-import { V2Header } from './components/v2/V2Header';
-import { V2HeroSection } from './components/v2/V2HeroSection';
-import { V2Portfolio } from './components/v2/V2Portfolio';
-import { V2Testimonials } from './components/v2/V2Testimonials';
-import { V2ProcessAndContact } from './components/v2/V2ProcessAndContact';
+import { V3Header } from './components/v3/V3Header';
+import { V3HeroSection } from './components/v3/V3HeroSection';
+import { V3Portfolio } from './components/v3/V3Portfolio';
+import { V3Testimonials } from './components/v3/V3Testimonials';
+import { V3ProcessAndContact } from './components/v3/V3ProcessAndContact';
 import './App.css';
 
 function App() {
   return (
-    <div className="v2-app">
-      <V2Header />
+    <div className="v3-app">
+      <V3Header />
       <main>
-        <V2HeroSection />
-        <V2Portfolio />
-        <V2Testimonials />
-        <V2ProcessAndContact />
+        <V3HeroSection />
+        <V3Portfolio />
+        <V3Testimonials />
+        <V3ProcessAndContact />
       </main>
     </div>
   )

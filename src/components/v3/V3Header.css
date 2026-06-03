@@ -64,6 +64,8 @@
 .v3-mobile-menu-btn {
   display: none;
   color: var(--v3-text);
+  position: relative;
+  z-index: 1001;
 }
 
 @media (max-width: 768px) {
